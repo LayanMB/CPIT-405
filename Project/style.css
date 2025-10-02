@@ -1,0 +1,222 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: url('images/bg.jpg') no-repeat center center fixed; 
+  background-size: cover;
+  color: #333;
+  line-height: 1.6;
+}
+
+/* Navbar */
+.navbar {
+  display: flex;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  position: sticky;
+  top: 0;
+}
+
+.navbar img.profile-pic {
+  width: 60px;
+  height: 60px;
+  border-radius: 50%;
+  margin-right: 20px;
+}
+
+.navbar ul {
+  list-style: none;
+  display: flex;
+  gap: 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.navbar a:hover {
+  color: #0077b6;
+}
+
+.fragment-link {
+  color: #d62828;
+}
+
+/* Main Card */
+.card {
+  background: rgba(255, 255, 255, 0.9);
+  padding: 30px;
+  margin: 20px auto;
+  border-radius: 12px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.15);
+  max-width: 900px;
+}
+
+.card h1, .card h2, .card h3 {
+  color: #000;
+  margin-bottom: 10px;
+}
+
+/* Name & Title Styling */
+.name-title {
+  font-size: 2.5rem;
+  font-weight: bold;
+  color: #222;
+  text-align: center;
+  margin-bottom: 5px;
+}
+
+.subtitle {
+  font-size: 1.2rem;
+  font-weight: normal;
+  color: #555;
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* Bio styling */
+.bio::first-letter {
+  font-size: 150%;
+  color: #37515f;
+  font-weight: bold;
+}
+
+/* Skills */
+.skills ul {
+  list-style: square;
+  padding-left: 20px;
+}
+
+/* Social Media */
+.social {
+  margin-top: 20px;
+}
+
+.social a {
+  text-decoration: none;
+  margin-right: 15px;
+  color: #000;
+  font-weight: bold;
+  transition: color 0.3s;
+}
+
+.social a:hover {
+  color: #0077b6;
+}
+
+/* Tables */
+table {
+  width: 100%;
+  border-collapse: collapse;
+  margin: 20px 0;
+  background: rgba(255, 255, 255, 0.9);
+  border-radius: 8px;
+  overflow: hidden;
+  box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+th, td {
+  border: 1px solid #ccc;
+  padding: 10px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+}
+
+/* Schedule Table Specific Styling (odd/even rows and hover effects) */
+.schedule-table tr:nth-child(odd) {
+  background-color: #f0f0f0;
+}
+
+.schedule-table tr:nth-child(even) {
+  background-color: rgba(255, 255, 255, 0.9);
+}
+
+.schedule-table tr:nth-child(odd):hover {
+  background-color: #ffd699;
+}
+
+.schedule-table tr:nth-child(even):hover {
+  background-color: #b2ebf2;
+}
+
+/* Courses Table Specific Styling */
+.courses-table tr:nth-child(odd) {
+  background-color: #e9ecef;
+}
+
+.courses-table tr:hover {
+  background-color: #cfd8dc;
+}
+
+/* Form */
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 20px;
+  border-radius: 8px;
+  max-width: 500px;
+  margin: auto;
+}
+
+input, textarea, button {
+  padding: 10px;
+  border: 1px solid #ccc;
+  border-radius: 5px;
+}
+
+button {
+  background: #0077b6;
+  color: white;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+button:hover {
+  background: #023e8a;
+}
+
+@media (max-width: 768px) {
+  .navbar ul {
+    flex-direction: column;
+    gap: 10px;
+  }
+  .card {
+    padding: 15px;
+  }
+} 
+
+/* Footer */
+footer {
+  text-align: center;
+  background: rgba(255, 255, 255, 0.9);
+  padding: 10px;
+  position: relative;
+  bottom: 0;
+  width: 100%;
+}
+
+/* Profile Image Border Animation */
+.profile-pic {
+  border: 3px solid transparent;
+  border-radius: 50%;
+  animation: borderColorChange 3s infinite;
+}
+
+@keyframes borderColorChange {
+  0%   { border-color: rgb(179, 127, 127); }
+  25%  { border-color: orange; }
+  50%  { border-color: rgb(157, 127, 208); }
+  75%  { border-color: rgb(128, 197, 128); }
+  100% { border-color: red; }
+}
